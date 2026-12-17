@@ -1,0 +1,38 @@
+---
+- name: Start Storage instances first
+  hosts: storage
+  become: true
+  gather_facts: false
+  tasks:
+    - name: Start four disk DataNodes
+      ansible.builtin.systemd:
+        name: "ambry-blast-storage@{{ item }}.service"
+        state: started
+      loop: [1, 2, 3, 4]
+    - name: Wait for Storage ports
+      ansible.builtin.wait_for:
+        host: 127.0.0.1
+        port: "{{ item }}"
+        timeout: 180
+      loop: [6767, 6768, 6769, 6770]
+
+- name: Start four Frontends per client
+  hosts: clients
+  become: true
+  gather_facts: false
+  tasks:
+    - ansible.builtin.copy:
+        content: "{{ selector_mode }}\n"
+        dest: /opt/ambry-blast/run/current-mode
+        mode: "0644"
+    - name: Start Frontends
+      ansible.builtin.systemd:
+        name: "ambry-blast-frontend@{{ item }}.service"
+        state: started
+      loop: [1274, 1275, 1276, 1277]
+    - name: Wait for Frontend ports
+      ansible.builtin.wait_for:
+        host: 127.0.0.1
+        port: "{{ item }}"
+        timeout: 180
+      loop: [1274, 1275, 1276, 1277]

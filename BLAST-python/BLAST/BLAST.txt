@@ -1,0 +1,35 @@
+========== start logging at Mon Apr 20 15:03:39 2026 ==========
+========== stop logging at Mon Apr 20 15:05:06 2026 ==========
+========== start logging at Mon Apr 20 15:05:08 2026 ==========
+MAX/MIN used capacity deviation: 1.060592080198114 / 0.8823384965234784
+========== stop logging at Mon Apr 20 15:20:01 2026 ==========
+========== start logging at Mon Apr 20 15:39:30 2026 ==========
+MAX/MIN used capacity deviation: 1.0430122809315172 / 0.9468535693875606
+========== stop logging at Mon Apr 20 16:06:52 2026 ==========
+========== start logging at Mon Apr 20 16:10:30 2026 ==========
+MAX/MIN used capacity deviation: 1.0392172766453946 / 0.9484720270978187
+========== stop logging at Mon Apr 20 16:36:49 2026 ==========
+========== start logging at Mon Apr 20 17:36:31 2026 ==========
+MAX/MIN used capacity deviation: 1.046751476331079 / 0.9474116582531669
+========== stop logging at Mon Apr 20 18:03:55 2026 ==========
+========== start logging at Wed Apr 22 15:36:38 2026 ==========
+MAX/MIN used capacity deviation: 1.0218413978494623 / 0.9835349462365591
+========== stop logging at Wed Apr 22 15:36:54 2026 ==========
+========== start logging at Wed Apr 22 15:37:37 2026 ==========
+MAX/MIN used capacity deviation: 1.006108202443281 / 0.9938318062827225
+========== stop logging at Wed Apr 22 15:40:23 2026 ==========
+========== start logging at Wed Apr 22 15:40:28 2026 ==========
+MAX/MIN used capacity deviation: 1.012729057591623 / 0.9787958115183246
+========== stop logging at Wed Apr 22 15:43:13 2026 ==========
+========== start logging at Wed Apr 22 15:47:01 2026 ==========
+MAX/MIN used capacity deviation: 1.0292048429319371 / 0.953517670157068
+========== stop logging at Wed Apr 22 15:48:05 2026 ==========
+========== start logging at Wed Apr 22 15:48:30 2026 ==========
+MAX/MIN used capacity deviation: 1.01962260034904 / 0.9734838568935428
+========== stop logging at Wed Apr 22 15:50:07 2026 ==========
+========== start logging at Wed Apr 22 15:50:10 2026 ==========
+MAX/MIN used capacity deviation: 1.018433682373473 / 0.9745691535776614
+========== stop logging at Wed Apr 22 15:51:51 2026 ==========
+========== start logging at Wed Apr 22 15:52:35 2026 ==========
+MAX/MIN used capacity deviation: 1.0198262798709228 / 0.9799815759637188
+========== stop logging at Wed Apr 22 15:55:53 2026 ==========

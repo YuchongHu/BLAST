@@ -1,0 +1,5012 @@
+{
+  "placement_algorithm": "seeded-static-cluster-manager-two-choice",
+  "partitions": [
+    {
+      "partition_id": "0",
+      "replicas": [
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "1",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "2",
+      "replicas": [
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40005,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "3",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "4",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "5",
+      "replicas": [
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40013,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "6",
+      "replicas": [
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "7",
+      "replicas": [
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "8",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40004,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "9",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "10",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40001,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "11",
+      "replicas": [
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "12",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "13",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40009,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "14",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40009,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "15",
+      "replicas": [
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40005,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "16",
+      "replicas": [
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40011,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "17",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40002,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "18",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40005,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "19",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40001,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "20",
+      "replicas": [
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40001,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "21",
+      "replicas": [
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40011,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "22",
+      "replicas": [
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40005,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "23",
+      "replicas": [
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "24",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "25",
+      "replicas": [
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40014,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "26",
+      "replicas": [
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "27",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40008,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "28",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40014,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "29",
+      "replicas": [
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40004,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "30",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40011,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "31",
+      "replicas": [
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40013,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "32",
+      "replicas": [
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40005,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "33",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "34",
+      "replicas": [
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40003,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "35",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40005,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "36",
+      "replicas": [
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "37",
+      "replicas": [
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40009,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "38",
+      "replicas": [
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "39",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40011,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "40",
+      "replicas": [
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40011,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "41",
+      "replicas": [
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40013,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "42",
+      "replicas": [
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40014,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "43",
+      "replicas": [
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "44",
+      "replicas": [
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40010,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "45",
+      "replicas": [
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40004,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "46",
+      "replicas": [
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40003,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "47",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "48",
+      "replicas": [
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "49",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "50",
+      "replicas": [
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40010,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "51",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "52",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40014,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "53",
+      "replicas": [
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40008,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "54",
+      "replicas": [
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "55",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "56",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "57",
+      "replicas": [
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40011,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "58",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "59",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "60",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "61",
+      "replicas": [
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40010,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "62",
+      "replicas": [
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "63",
+      "replicas": [
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40008,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "64",
+      "replicas": [
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "65",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "66",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "67",
+      "replicas": [
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40009,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "68",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40005,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "69",
+      "replicas": [
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40014,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "70",
+      "replicas": [
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40005,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "71",
+      "replicas": [
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40010,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "72",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40005,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "73",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "74",
+      "replicas": [
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "75",
+      "replicas": [
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40013,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "76",
+      "replicas": [
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40014,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "77",
+      "replicas": [
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40001,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "78",
+      "replicas": [
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40010,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "79",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "80",
+      "replicas": [
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "81",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40001,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "82",
+      "replicas": [
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "83",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "84",
+      "replicas": [
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "85",
+      "replicas": [
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40001,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "86",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40005,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "87",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "88",
+      "replicas": [
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40008,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "89",
+      "replicas": [
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "90",
+      "replicas": [
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40002,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "91",
+      "replicas": [
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "92",
+      "replicas": [
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40001,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "93",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "94",
+      "replicas": [
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40004,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "95",
+      "replicas": [
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40009,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "96",
+      "replicas": [
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40003,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "97",
+      "replicas": [
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40001,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "98",
+      "replicas": [
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "99",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40013,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "100",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "101",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40010,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "102",
+      "replicas": [
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "103",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40004,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "104",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "105",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40009,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "106",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "107",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40002,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "108",
+      "replicas": [
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40004,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "109",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40011,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "110",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "111",
+      "replicas": [
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "112",
+      "replicas": [
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "113",
+      "replicas": [
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "114",
+      "replicas": [
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "115",
+      "replicas": [
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40010,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "116",
+      "replicas": [
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "117",
+      "replicas": [
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "118",
+      "replicas": [
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "119",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40004,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "120",
+      "replicas": [
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40001,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "121",
+      "replicas": [
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "122",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40003,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "123",
+      "replicas": [
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "124",
+      "replicas": [
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40003,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "125",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40004,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "126",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "127",
+      "replicas": [
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40002,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "128",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "129",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "130",
+      "replicas": [
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40009,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "131",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40011,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "132",
+      "replicas": [
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "133",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40001,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "134",
+      "replicas": [
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40005,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "135",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "136",
+      "replicas": [
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "137",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40008,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "138",
+      "replicas": [
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "139",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "140",
+      "replicas": [
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "141",
+      "replicas": [
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40013,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "142",
+      "replicas": [
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "143",
+      "replicas": [
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40003,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "144",
+      "replicas": [
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40008,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "145",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "146",
+      "replicas": [
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "147",
+      "replicas": [
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40001,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "148",
+      "replicas": [
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "149",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "150",
+      "replicas": [
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40011,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "151",
+      "replicas": [
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40002,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "152",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40010,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "153",
+      "replicas": [
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "154",
+      "replicas": [
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40003,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "155",
+      "replicas": [
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40009,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "156",
+      "replicas": [
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "157",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "158",
+      "replicas": [
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "159",
+      "replicas": [
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40013,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "160",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40011,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "161",
+      "replicas": [
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40003,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "162",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40002,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "163",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "164",
+      "replicas": [
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40013,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "165",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "166",
+      "replicas": [
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40001,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "167",
+      "replicas": [
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40001,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "168",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40011,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "169",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "170",
+      "replicas": [
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "171",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40006,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "172",
+      "replicas": [
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40013,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "173",
+      "replicas": [
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40004,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "174",
+      "replicas": [
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40007,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "175",
+      "replicas": [
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40000,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "176",
+      "replicas": [
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40005,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "177",
+      "replicas": [
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40005,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40010,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "178",
+      "replicas": [
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40015,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40008,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "179",
+      "replicas": [
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40010,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "180",
+      "replicas": [
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40013",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40013,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "181",
+      "replicas": [
+        {
+          "node": "localhost:40009",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40009,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40004,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "182",
+      "replicas": [
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40006",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40006,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "183",
+      "replicas": [
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40002,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40008,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "184",
+      "replicas": [
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40001,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40008",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40008,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "185",
+      "replicas": [
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40005",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40005,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "186",
+      "replicas": [
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt1",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40014,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "187",
+      "replicas": [
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40011",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40011,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40010,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "188",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40012,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40001",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40001,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "189",
+      "replicas": [
+        {
+          "node": "localhost:40003",
+          "hostname": "localhost",
+          "disk": "/mnt2",
+          "port": 40003,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40014",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40014,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40015",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40015,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "190",
+      "replicas": [
+        {
+          "node": "localhost:40010",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40010,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40000",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40000,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40012",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40012,
+          "datacenter": "DC0"
+        }
+      ]
+    },
+    {
+      "partition_id": "191",
+      "replicas": [
+        {
+          "node": "localhost:40004",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40004,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40007",
+          "hostname": "localhost",
+          "disk": "/mnt0",
+          "port": 40007,
+          "datacenter": "DC0"
+        },
+        {
+          "node": "localhost:40002",
+          "hostname": "localhost",
+          "disk": "/mnt3",
+          "port": 40002,
+          "datacenter": "DC0"
+        }
+      ]
+    }
+  ],
+  "cluster_name": "blast-cluster-scale-sensitivity-p192-seed1",
+  "layout_seed": 1,
+  "replication_factor": 3,
+  "partition_count": 192,
+  "seed": 1,
+  "disk_capacity_bytes": 1099511627776,
+  "generator": "Ambry TestHardwareLayout + PartitionLayout.addNewPartition + seeded StaticClusterManager two-choice policy",
+  "replica_capacity_bytes": 100000000000,
+  "disk_count": 64,
+  "experiment_family": "cluster-scale-sensitivity",
+  "schema_version": 1,
+  "partition_class": "blast-default",
+  "ambry_commit": "2ff84c464bdf935197c0de19fa77ccc1ecc44c8d",
+  "disks_per_node": 4,
+  "node_count": 16
+}

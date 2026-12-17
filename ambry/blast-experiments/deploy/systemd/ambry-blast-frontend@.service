@@ -1,0 +1,17 @@
+[Unit]
+Description=Ambry BLAST Frontend port %i
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/ambry-blast
+ExecStart=/opt/ambry-blast/bin/start-frontend.sh %i
+Restart=no
+TimeoutStopSec=120
+KillSignal=SIGTERM
+LimitNOFILE=1048576
+
+[Install]
+WantedBy=multi-user.target

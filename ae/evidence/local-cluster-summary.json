@@ -1,0 +1,181 @@
+{
+  "kind": "blast-ae-fast27-local-cluster-summary",
+  "branch": "ae-fast27",
+  "base_commit": "a2fbc89bab6c1ae5d5f2d51142475fc37061b7fd",
+  "exit_code": 0,
+  "driver_err_bytes": 0,
+  "total_events": 22,
+  "event_counts": {
+    "cluster": 1,
+    "initial_version": 2,
+    "cold_read": 12,
+    "after_out_version": 2,
+    "after_in_version": 2,
+    "layout_passed": 2,
+    "live_passed": 1
+  },
+  "binary_sha256": {
+    "ceph": "7ee9eba6a81050ac841caf0f8039c44fe91b20f9170516ff0f3254bb0ab77f7f",
+    "ceph-mon": "a8afd23e8a387047b19027fc17d33c5bde6920a2e3590098ab0bda6be6c869a3",
+    "ceph-mgr": "2afd25892c9cb23aee33abd770753db95ce475f369cdbc6f6bff51a747e064f3",
+    "ceph-osd": "a8b7ca47ec8178cdd6e0d66015aeb6400fe1e284928e657711eee685b73fa5ee",
+    "librados.so": "c646e3d51bdbcfb1575f225a291f362095a787cf722a96d60fd1e0a3833c85a3",
+    "librbd.so": "dbafd608904e58c5199b152d55dcbf530baea526f169ca2b58758d767ec4b5a5",
+    "libcls_rbd.so": "432bffd600efbc9938c5a58bf90817a2c7f7217d3ff760d7d8f47dadf75b40a8",
+    "libec_jerasure.so": "0fc36c2054cc28f525bd4262be88a7859ecc71c3b35dd28c2952e96ad70b3c47",
+    "rados.cpython-310-x86_64-linux-gnu.so": "5976440056b831f9f5c610a1c9d9e7e225c7a7182409a0b2fb05de9c79f6a7a0",
+    "rbd.cpython-310-x86_64-linux-gnu.so": "bed8fb503fc53cb6a7261cb068f5356be7927f4b01674bb437a4b03462a248e4",
+    "cephfs.cpython-310-x86_64-linux-gnu.so": "3586fc63e7d9535bf98a26c0c069cc13c5b095b303e3cea07d91fd7fcbd9c761"
+  },
+  "milestones": [
+    {
+      "d": 7,
+      "event": "initial_version",
+      "fingerprint": 1396922696532001707,
+      "pool": "ae-rep3",
+      "pool_id": 3,
+      "versions": 1
+    },
+    {
+      "bytes": 8388608,
+      "event": "cold_read",
+      "image": "v1-img",
+      "pool": "ae-rep3",
+      "sha256": "0a2da4518563a542284fbf281e4d9735a6574392960370d38b560df37cd83dea"
+    },
+    {
+      "d": 4,
+      "event": "after_out_version",
+      "fingerprint": 16687263475584439940,
+      "pool": "ae-rep3",
+      "versions": 2,
+      "victim": 5
+    },
+    {
+      "bytes": 8388608,
+      "event": "cold_read",
+      "image": "v1-img",
+      "pool": "ae-rep3",
+      "sha256": "0a2da4518563a542284fbf281e4d9735a6574392960370d38b560df37cd83dea"
+    },
+    {
+      "bytes": 4194304,
+      "event": "cold_read",
+      "image": "v2-img",
+      "pool": "ae-rep3",
+      "sha256": "95089da17de75fb26a2ce27e1ed429b42d29c42917d69ad329b17e21f3351492"
+    },
+    {
+      "d": 7,
+      "event": "after_in_version",
+      "fingerprint": 1396922696532001707,
+      "pool": "ae-rep3",
+      "versions": 3,
+      "victim": 5
+    },
+    {
+      "bytes": 8388608,
+      "event": "cold_read",
+      "image": "v1-img",
+      "pool": "ae-rep3",
+      "sha256": "0a2da4518563a542284fbf281e4d9735a6574392960370d38b560df37cd83dea"
+    },
+    {
+      "bytes": 4194304,
+      "event": "cold_read",
+      "image": "v2-img",
+      "pool": "ae-rep3",
+      "sha256": "95089da17de75fb26a2ce27e1ed429b42d29c42917d69ad329b17e21f3351492"
+    },
+    {
+      "bytes": 4194304,
+      "event": "cold_read",
+      "image": "v3-img",
+      "pool": "ae-rep3",
+      "sha256": "441334f7204da371ff6755ea4096fd11f21a8852c33b2cc7baa67ad0ce3574c8"
+    },
+    {
+      "event": "layout_passed",
+      "layout": "rep3",
+      "versions": 3
+    },
+    {
+      "d": 2,
+      "event": "initial_version",
+      "fingerprint": 6024785677077275072,
+      "pool": "ae-ec42",
+      "pool_id": 4,
+      "versions": 1
+    },
+    {
+      "bytes": 8388608,
+      "event": "cold_read",
+      "image": "v1-img",
+      "pool": "ae-ec42",
+      "sha256": "0a2da4518563a542284fbf281e4d9735a6574392960370d38b560df37cd83dea"
+    },
+    {
+      "d": 1,
+      "event": "after_out_version",
+      "fingerprint": 8061282131243011653,
+      "pool": "ae-ec42",
+      "versions": 2,
+      "victim": 2
+    },
+    {
+      "bytes": 8388608,
+      "event": "cold_read",
+      "image": "v1-img",
+      "pool": "ae-ec42",
+      "sha256": "0a2da4518563a542284fbf281e4d9735a6574392960370d38b560df37cd83dea"
+    },
+    {
+      "bytes": 4194304,
+      "event": "cold_read",
+      "image": "v2-img",
+      "pool": "ae-ec42",
+      "sha256": "95089da17de75fb26a2ce27e1ed429b42d29c42917d69ad329b17e21f3351492"
+    },
+    {
+      "d": 2,
+      "event": "after_in_version",
+      "fingerprint": 6024785677077275072,
+      "pool": "ae-ec42",
+      "versions": 3,
+      "victim": 2
+    },
+    {
+      "bytes": 8388608,
+      "event": "cold_read",
+      "image": "v1-img",
+      "pool": "ae-ec42",
+      "sha256": "0a2da4518563a542284fbf281e4d9735a6574392960370d38b560df37cd83dea"
+    },
+    {
+      "bytes": 4194304,
+      "event": "cold_read",
+      "image": "v2-img",
+      "pool": "ae-ec42",
+      "sha256": "95089da17de75fb26a2ce27e1ed429b42d29c42917d69ad329b17e21f3351492"
+    },
+    {
+      "bytes": 4194304,
+      "event": "cold_read",
+      "image": "v3-img",
+      "pool": "ae-ec42",
+      "sha256": "441334f7204da371ff6755ea4096fd11f21a8852c33b2cc7baa67ad0ce3574c8"
+    },
+    {
+      "event": "layout_passed",
+      "layout": "ec42",
+      "versions": 3
+    },
+    {
+      "event": "live_passed",
+      "layouts": [
+        "rep3",
+        "ec42"
+      ]
+    }
+  ]
+}

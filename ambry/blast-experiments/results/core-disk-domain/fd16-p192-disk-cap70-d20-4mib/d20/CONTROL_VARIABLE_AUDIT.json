@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "expectedObjectCountPerPhase": 280060,
+  "expectedObjectBytes": 4194304,
+  "cells": {
+    "disk-blast-d20": {
+      "status": "PASS",
+      "checks": {
+        "putCount": true,
+        "getCount": true,
+        "blobCount": true,
+        "putObjectIndicesUnique": true,
+        "getObjectIndicesUnique": true,
+        "blobObjectIndicesUnique": true,
+        "putAndGetObjectSetsEqual": true,
+        "putAndBlobObjectSetsEqual": true,
+        "putSizesExactly4MiB": true,
+        "getSizesExactly4MiB": true,
+        "putAllSuccess201": true,
+        "getAllSuccess200": true,
+        "putMappingKeysPresent": true,
+        "getDoesNotCarryMappingKey": true,
+        "hashesMatchReference": true
+      },
+      "hashes": {
+        "putObjectIndexSetSha256": "c4933817bab75eafa892cc59daa2b006350b240c67966d13d8b282f1bbd1a1fa",
+        "getObjectIndexSetSha256": "c4933817bab75eafa892cc59daa2b006350b240c67966d13d8b282f1bbd1a1fa",
+        "mappingKeyByObjectSha256": "20152c9ceff3215752823b9270ba6cf82bc7c10a4d2df370518df20dda8bea94",
+        "payloadByObjectSha256": "0d3ba3e69e1093e1a12881219431d736d01f08474eabeb0299adaa340f9390e5"
+      }
+    }
+  },
+  "globalChecks": {
+    "allCellChecksPassed": true,
+    "singleD20WeightFilePresent": true,
+    "singleD20LayoutFingerprintPresent": true,
+    "d20UsesValidatedWRHProductionJar": true,
+    "applicationRetryDisabled": true,
+    "getUsesExistingBlobIdsWithoutPartitionSelection": true
+  },
+  "weightsSha256": [
+    "94a3d9a935993bd20cce3b8a91c76ecea7719c1e18e19a0990c4f4c6047fd8f7"
+  ],
+  "layoutFingerprints": [
+    "sha256:ed2fadfe557d51c9854c3a4bef14f66819e3f80628e083784d4a2f1bac270e00"
+  ]
+}

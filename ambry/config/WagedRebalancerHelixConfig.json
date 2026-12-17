@@ -1,0 +1,15 @@
+{
+  "idealStateConfigFields": {
+    "numReplicas": 3,
+    "minActiveReplicas": 2
+  },
+  "clusterConfigFields": {
+    "evenness": 3,
+    "lessMovement": 4,
+    "partitionDiskWeightInGB": 386,
+    "maxPartitionInTransition": 1500,
+    "delayRebalanceTimeInMs": 21600000,
+    "errorThresholdForLoadBalance": 2000,
+    "maxThreadsForStateTransition": 300
+  }
+}

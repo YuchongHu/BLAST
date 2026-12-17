@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "expectedObjectCountPerPhase": 280060,
+  "expectedObjectBytes": 4194304,
+  "cells": {
+    "disk-native": {
+      "status": "PASS",
+      "checks": {
+        "putCount": true,
+        "getCount": true,
+        "blobCount": true,
+        "putObjectIndicesUnique": true,
+        "getObjectIndicesUnique": true,
+        "blobObjectIndicesUnique": true,
+        "putAndGetObjectSetsEqual": true,
+        "putAndBlobObjectSetsEqual": true,
+        "putSizesExactly4MiB": true,
+        "getSizesExactly4MiB": true,
+        "putAllSuccess201": true,
+        "getAllSuccess200": true,
+        "putMappingKeysPresent": true,
+        "getDoesNotCarryMappingKey": true,
+        "hashesMatchNative": true
+      },
+      "hashes": {
+        "putObjectIndexSetSha256": "c4933817bab75eafa892cc59daa2b006350b240c67966d13d8b282f1bbd1a1fa",
+        "getObjectIndexSetSha256": "c4933817bab75eafa892cc59daa2b006350b240c67966d13d8b282f1bbd1a1fa",
+        "mappingKeyByObjectSha256": "d152ae5b1a52f5ef7442bd9ca74ab3a981f9620dda4b3e1dff173d7881d25203",
+        "payloadByObjectSha256": "0d3ba3e69e1093e1a12881219431d736d01f08474eabeb0299adaa340f9390e5"
+      }
+    },
+    "disk-blast-full": {
+      "status": "PASS",
+      "checks": {
+        "putCount": true,
+        "getCount": true,
+        "blobCount": true,
+        "putObjectIndicesUnique": true,
+        "getObjectIndicesUnique": true,
+        "blobObjectIndicesUnique": true,
+        "putAndGetObjectSetsEqual": true,
+        "putAndBlobObjectSetsEqual": true,
+        "putSizesExactly4MiB": true,
+        "getSizesExactly4MiB": true,
+        "putAllSuccess201": true,
+        "getAllSuccess200": true,
+        "putMappingKeysPresent": true,
+        "getDoesNotCarryMappingKey": true,
+        "hashesMatchNative": true
+      },
+      "hashes": {
+        "putObjectIndexSetSha256": "c4933817bab75eafa892cc59daa2b006350b240c67966d13d8b282f1bbd1a1fa",
+        "getObjectIndexSetSha256": "c4933817bab75eafa892cc59daa2b006350b240c67966d13d8b282f1bbd1a1fa",
+        "mappingKeyByObjectSha256": "d152ae5b1a52f5ef7442bd9ca74ab3a981f9620dda4b3e1dff173d7881d25203",
+        "payloadByObjectSha256": "0d3ba3e69e1093e1a12881219431d736d01f08474eabeb0299adaa340f9390e5"
+      }
+    },
+    "disk-blast-d7": {
+      "status": "PASS",
+      "checks": {
+        "putCount": true,
+        "getCount": true,
+        "blobCount": true,
+        "putObjectIndicesUnique": true,
+        "getObjectIndicesUnique": true,
+        "blobObjectIndicesUnique": true,
+        "putAndGetObjectSetsEqual": true,
+        "putAndBlobObjectSetsEqual": true,
+        "putSizesExactly4MiB": true,
+        "getSizesExactly4MiB": true,
+        "putAllSuccess201": true,
+        "getAllSuccess200": true,
+        "putMappingKeysPresent": true,
+        "getDoesNotCarryMappingKey": true,
+        "hashesMatchNative": true
+      },
+      "hashes": {
+        "putObjectIndexSetSha256": "c4933817bab75eafa892cc59daa2b006350b240c67966d13d8b282f1bbd1a1fa",
+        "getObjectIndexSetSha256": "c4933817bab75eafa892cc59daa2b006350b240c67966d13d8b282f1bbd1a1fa",
+        "mappingKeyByObjectSha256": "d152ae5b1a52f5ef7442bd9ca74ab3a981f9620dda4b3e1dff173d7881d25203",
+        "payloadByObjectSha256": "0d3ba3e69e1093e1a12881219431d736d01f08474eabeb0299adaa340f9390e5"
+      }
+    }
+  },
+  "globalChecks": {
+    "allCellChecksPassed": true,
+    "allModesUseSameWeightsFile": true,
+    "allModesUseSameLayoutFingerprint": true,
+    "fullAndD7UseSameWRHProductionJar": true,
+    "applicationRetryDisabled": true,
+    "getUsesExistingBlobIdsWithoutPartitionSelection": true
+  },
+  "weightsSha256": [
+    "b28d7de8c7c0bcc2fcd02bb75c42418feb75d2446f8d8b22ca096fd7158ef3fc"
+  ],
+  "layoutFingerprints": [
+    "sha256:3aae44707562bde3a00b00b99d2ced6c6227dd496410530290a8d41289a60cb2"
+  ]
+}

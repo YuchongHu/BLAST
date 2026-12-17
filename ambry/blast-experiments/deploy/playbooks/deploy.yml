@@ -1,0 +1,93 @@
+---
+- name: Deploy disk-domain Ambry Storage instances
+  hosts: storage
+  become: true
+  gather_facts: false
+  tasks:
+    - name: Create isolated deployment directories
+      ansible.builtin.file:
+        path: "{{ item }}"
+        state: directory
+        owner: root
+        group: root
+        mode: "0755"
+      loop:
+        - /opt/ambry-blast/bin
+        - /opt/ambry-blast/config
+        - /opt/ambry-blast/lib
+        - /opt/ambry-blast/logs
+        - /opt/ambry-blast/run
+        - /opt/ambry-blast/stats
+        - /opt/ambry-blast/diagnostics
+    - name: Create isolated experiment data directories
+      ansible.builtin.file:
+        path: "/mnt/ambry-disk{{ item }}/{{ data_directory_name }}"
+        state: directory
+        owner: root
+        group: root
+        mode: "0755"
+      loop: [1, 2, 3, 4]
+    - name: Copy candidate JAR
+      ansible.builtin.copy:
+        src: "{{ ambry_jar }}"
+        dest: /opt/ambry-blast/lib/ambry.jar
+        mode: "0644"
+    - name: Copy generated configuration
+      ansible.builtin.copy:
+        src: "{{ generated_dir }}/"
+        dest: /opt/ambry-blast/config/
+        mode: preserve
+    - name: Record isolated data-directory name
+      ansible.builtin.copy:
+        content: "{{ data_directory_name }}\n"
+        dest: /opt/ambry-blast/config/data-directory-name
+        mode: "0644"
+    - name: Install Storage launcher and unit
+      ansible.builtin.copy:
+        src: "{{ item.src }}"
+        dest: "{{ item.dest }}"
+        mode: "{{ item.mode }}"
+      loop:
+        - {src: "{{ experiment_root }}/deploy/bin/start-storage.sh", dest: /opt/ambry-blast/bin/start-storage.sh, mode: "0755"}
+        - {src: "{{ experiment_root }}/deploy/systemd/ambry-blast-storage@.service", dest: /etc/systemd/system/ambry-blast-storage@.service, mode: "0644"}
+    - ansible.builtin.systemd:
+        daemon_reload: true
+
+- name: Deploy Ambry Frontends
+  hosts: clients
+  become: true
+  gather_facts: false
+  tasks:
+    - name: Create isolated Frontend directories
+      ansible.builtin.file:
+        path: "{{ item }}"
+        state: directory
+        owner: root
+        group: root
+        mode: "0755"
+      loop:
+        - /opt/ambry-blast/bin
+        - /opt/ambry-blast/config
+        - /opt/ambry-blast/lib
+        - /opt/ambry-blast/logs
+        - /opt/ambry-blast/run
+        - /opt/ambry-blast/stats
+        - /opt/ambry-blast/diagnostics
+    - ansible.builtin.copy:
+        src: "{{ ambry_jar }}"
+        dest: /opt/ambry-blast/lib/ambry.jar
+        mode: "0644"
+    - ansible.builtin.copy:
+        src: "{{ generated_dir }}/"
+        dest: /opt/ambry-blast/config/
+        mode: preserve
+    - name: Install Frontend launcher and unit
+      ansible.builtin.copy:
+        src: "{{ item.src }}"
+        dest: "{{ item.dest }}"
+        mode: "{{ item.mode }}"
+      loop:
+        - {src: "{{ experiment_root }}/deploy/bin/start-frontend.sh", dest: /opt/ambry-blast/bin/start-frontend.sh, mode: "0755"}
+        - {src: "{{ experiment_root }}/deploy/systemd/ambry-blast-frontend@.service", dest: /etc/systemd/system/ambry-blast-frontend@.service, mode: "0644"}
+    - ansible.builtin.systemd:
+        daemon_reload: true

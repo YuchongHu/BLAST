@@ -1,0 +1,444 @@
+{
+  "clusterName": "ambry-scale16-profile-a-p1024",
+  "version": 1,
+  "datacenters": [
+    {
+      "dataNodes": [
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage01",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage02",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage03",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage04",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage05",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage06",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage07",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage08",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage09",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage10",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage11",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage12",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage13",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage14",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage15",
+          "port": 6767
+        },
+        {
+          "disks": [
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk1/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk2/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk3/ambry-scale16-data/profile-a"
+            },
+            {
+              "capacityInBytes": 107374182400,
+              "hardwareState": "AVAILABLE",
+              "mountPath": "/mnt/ambry-disk4/ambry-scale16-data/profile-a"
+            }
+          ],
+          "hardwareState": "AVAILABLE",
+          "hostname": "storage16",
+          "port": 6767
+        }
+      ],
+      "name": "DC0",
+      "id": "1"
+    }
+  ]
+}

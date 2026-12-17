@@ -1,0 +1,49 @@
+---
+- name: Validate inventory cardinality
+  hosts: localhost
+  gather_facts: false
+  tasks:
+    - ansible.builtin.assert:
+        that:
+          - groups['storage'] | length == expected_storage_count | int
+          - groups['clients'] | length == expected_client_count | int
+        fail_msg: "Inventory does not match the selected experiment profile"
+
+- name: Read-only Storage preflight
+  hosts: storage
+  become: true
+  gather_facts: true
+  tasks:
+    - name: Check hostname, Java, mounts, filesystems, ports, and inactive Ambry services
+      ansible.builtin.shell: |
+        set -euo pipefail
+        test "$(hostname -s)" = "{{ inventory_hostname }}"
+        java -version >/dev/null 2>&1
+        test "$(ss -lntH | awk '$4 ~ /:67(67|68|69|70)$/ {n++} END {print n+0}')" = 0
+        test "$(systemctl list-units --type=service --state=active --no-legend 'ambry*' | wc -l)" = 0
+        for disk in 1 2 3 4; do
+          mount="/mnt/ambry-disk${disk}"
+          test "$(findmnt -n -T "${mount}" -o TARGET)" = "${mount}"
+          test "$(findmnt -n -T "${mount}" -o FSTYPE)" = ext4
+          test -w "${mount}"
+          test "$(df -B1 --output=avail "${mount}" | tail -1)" -gt 35000000000
+        done
+      args:
+        executable: /bin/bash
+      changed_when: false
+
+- name: Read-only client preflight
+  hosts: clients
+  become: true
+  gather_facts: true
+  tasks:
+    - name: Check hostname, Java, Python, and Frontend ports
+      ansible.builtin.shell: |
+        set -euo pipefail
+        test "$(hostname -s)" = "{{ inventory_hostname }}"
+        java -version >/dev/null 2>&1
+        python3 --version >/dev/null
+        test "$(ss -lntH | awk '$4 ~ /:12(74|75|76|77)$/ {n++} END {print n+0}')" = 0
+      args:
+        executable: /bin/bash
+      changed_when: false

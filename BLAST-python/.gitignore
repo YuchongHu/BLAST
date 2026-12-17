@@ -1,0 +1,17 @@
+*.so
+*~
+*.pyc
+*.pyo
+.coverage*
+.tox
+*.egg-info
+*.egg
+dist
+.cache/
+.eggs/
+virtualenv/
+AUTHORS
+build/
+.idea/
+wheelhouse/
+crush/

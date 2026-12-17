@@ -1,0 +1,31 @@
+{
+  "storage": [
+    "ae-s00",
+    "ae-s01",
+    "ae-s02",
+    "ae-s03",
+    "ae-s04",
+    "ae-s05",
+    "ae-s06",
+    "ae-s07"
+  ],
+  "clients": [
+    "ae-c00",
+    "ae-c01",
+    "ae-c02",
+    "ae-c03"
+  ],
+  "prefix": "/opt/blast-ae",
+  "fsid": "",
+  "libraries": {
+    "librados": "c646e3d51bdbcfb1575f225a291f362095a787cf722a96d60fd1e0a3833c85a3",
+    "librbd": "dbafd608904e58c5199b152d55dcbf530baea526f169ca2b58758d767ec4b5a5"
+  },
+  "tag": "osd32-ec42",
+  "layout": "ec42",
+  "pgs": 1024,
+  "mode": "auto",
+  "seconds": 60,
+  "direction": "read",
+  "repeat": 1
+}

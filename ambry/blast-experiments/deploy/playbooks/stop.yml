@@ -1,0 +1,26 @@
+---
+- name: Stop Frontends
+  hosts: clients
+  become: true
+  gather_facts: false
+  tasks:
+    - ansible.builtin.systemd:
+        name: "ambry-blast-frontend@{{ item }}.service"
+        state: stopped
+      loop: [1274, 1275, 1276, 1277]
+      failed_when: false
+
+- name: Stop Storage instances
+  hosts: storage
+  become: true
+  gather_facts: false
+  tasks:
+    - ansible.builtin.systemd:
+        name: "ambry-blast-storage@{{ item }}.service"
+        state: stopped
+      loop: [1, 2, 3, 4]
+      failed_when: false
+    - name: Verify all experiment ports are closed
+      ansible.builtin.shell: |
+        test "$(ss -lntH | awk '$4 ~ /:67(67|68|69|70)$/ {n++} END {print n+0}')" = 0
+      changed_when: false

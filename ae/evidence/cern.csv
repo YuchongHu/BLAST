@@ -1,0 +1,3 @@
+profile,axis,method,osds,pgs,pool,d,auto_d,capacity_gib,stop_pct,objects,peak_pct,imbalance_pct,ns_per_object,iterations,residual,layout_sha256,old_objects,post_remap_imbalance_pct
+cern,osds,ceph,7200,262144,3,0,0,32,100,14423413,100.0,36.31170375555355,314.35842660818213,0,0,4dc4191b1c40df28d71f663cc68d10af33ed7f9471c05df71055d8437cbbcf41,0,
+cern,osds,d,7200,262144,3,15,13,32,100,18814270,100.0,4.4994039099045535,4953.3577557885583,18,1.9627699710516129e-14,4dc4191b1c40df28d71f663cc68d10af33ed7f9471c05df71055d8437cbbcf41,0,

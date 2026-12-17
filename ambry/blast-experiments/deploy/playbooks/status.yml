@@ -1,0 +1,30 @@
+---
+- name: Report Storage state
+  hosts: storage
+  gather_facts: false
+  tasks:
+    - ansible.builtin.shell: |
+        printf 'host=%s services=' "$(hostname -s)"
+        systemctl is-active ambry-blast-storage@{1,2,3,4}.service | tr '\n' ','
+        printf ' ports=%s\n' "$(ss -lntH | awk '$4 ~ /:67(67|68|69|70)$/ {n++} END {print n+0}')"
+      changed_when: false
+      args:
+        executable: /bin/bash
+      register: state
+    - ansible.builtin.debug:
+        var: state.stdout
+
+- name: Report Frontend state
+  hosts: clients
+  gather_facts: false
+  tasks:
+    - ansible.builtin.shell: |
+        printf 'host=%s services=' "$(hostname -s)"
+        systemctl is-active ambry-blast-frontend@{1274,1275,1276,1277}.service | tr '\n' ','
+        printf ' ports=%s\n' "$(ss -lntH | awk '$4 ~ /:12(74|75|76|77)$/ {n++} END {print n+0}')"
+      changed_when: false
+      args:
+        executable: /bin/bash
+      register: state
+    - ansible.builtin.debug:
+        var: state.stdout

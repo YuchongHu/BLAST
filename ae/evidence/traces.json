@@ -1,0 +1,16 @@
+{
+  "kind": "trace-input-check",
+  "ibm": {
+    "sha256": "b4465aba1d12415900d5efc1c73541da2f707d5a21fe25078f964bf9cf5a7724",
+    "objects": 59722,
+    "total_bytes": 204501042848,
+    "tail_bytes": 9071642272,
+    "tail_byte_pct": 4.435988269625941
+  },
+  "ebs": {
+    "manifest_sha256": "fcaf78f4c95577831b44a4691635a12ba320865276732f6cf6dbe1f2653d9f93",
+    "images": 24,
+    "requests": 31003680,
+    "prefill_objects": 67359
+  }
+}

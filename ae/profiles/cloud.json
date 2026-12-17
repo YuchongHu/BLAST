@@ -1,0 +1,31 @@
+{
+  "storage": [
+    "ae-s00",
+    "ae-s01",
+    "ae-s02",
+    "ae-s03",
+    "ae-s04",
+    "ae-s05",
+    "ae-s06",
+    "ae-s07"
+  ],
+  "clients": [
+    "ae-c00",
+    "ae-c01",
+    "ae-c02",
+    "ae-c03"
+  ],
+  "prefix": "/opt/blast-ae",
+  "fsid": "",
+  "libraries": {
+    "librados": "",
+    "librbd": ""
+  },
+  "tag": "trial",
+  "layout": "rep3",
+  "pgs": 1024,
+  "mode": "auto",
+  "seconds": 60,
+  "direction": "read",
+  "repeat": 1
+}

@@ -1,0 +1,4 @@
+# Runtime-only process state and sparse Ambry store data.  Configurations,
+# logs, and collected experiment results remain visible for review.
+clusters/nodes-*/data/
+clusters/nodes-*/pids/

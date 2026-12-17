@@ -1,0 +1,27 @@
+{
+    "_doc": {
+        "host_num":              "number of hosts in the cluster",
+        "disk_num":              "number of OSDs (disks) per host",
+        "overall_used_capacity": "target cluster utilization ratio (0.0 – 1.0)",
+        "type":                  "erasure-coding ('ec') or replication ('rep')",
+        "k":                     "number of data chunks in an EC stripe (ignored for 'rep')",
+        "m":                     "number of parity chunks in an EC stripe (ignored for 'rep')",
+        "pg_num":                "total number of placement groups; should be a power of 2",
+        "d":                     "candidate pool size for d-choice weighted rendezvous hashing",
+        "lsqr_damp":             "Tikhonov damping factor for the iterative least-squares solver",
+        "osd_caps":              "per-OSD capacity in GB as a list of length host_num*disk_num; null means uniform capacity equal to Balancer.disk_size",
+        "balance_method":        "'BLAST-full': least-square weights + full rendezvous hash over all PGs (slower, optimal); 'BLAST-d': least-square weights + d-choice sampling (faster, near-optimal); any other value: standard Ceph CRUSH with no weight optimization"
+    },
+
+    "balance_method": "BLAST-d",
+    "host_num": 16,
+    "disk_num": 4,
+    "overall_used_capacity": 0.7,
+    "type": "rep",
+    "k": 4,
+    "m": 2,
+    "pg_num": 2048,
+    "d": 12,
+    "lsqr_damp": 1e-3,
+    "osd_caps": null
+}

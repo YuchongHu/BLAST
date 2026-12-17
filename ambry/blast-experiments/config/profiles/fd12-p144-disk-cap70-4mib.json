@@ -1,0 +1,20 @@
+{
+  "profileId": "fd12-p144-disk-cap70-4mib",
+  "storageNodeCount": 12,
+  "disksPerNode": 4,
+  "partitionCount": 144,
+  "replicationFactor": 3,
+  "faultDomain": "disk",
+  "objectBytes": 4194304,
+  "putCount": 210045,
+  "getCount": 210045,
+  "targetFilesystemUsedDeltaPercent": 70.0,
+  "clientCount": 4,
+  "frontendsPerClient": 4,
+  "clientProcesses": 16,
+  "concurrencyPerProcess": 4,
+  "layoutSeed": 2026073101,
+  "datacenter": "DC0",
+  "replicaCapacityBytes": 25769803776,
+  "declaredDiskCapacityBytes": 257698037760
+}
