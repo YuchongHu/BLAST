@@ -135,12 +135,12 @@ def bootstrap_plan(p, mon_ip, devices, fsid=None):
                 "sudo chown \"$(id -un):$(id -gn)\" /etc/ceph/ceph.client.admin.keyring && "
                 "sudo chmod 600 /etc/ceph/ceph.client.admin.keyring && "
                 f"sudo env {env_str} ceph-authtool /tmp/ceph.mon.keyring --import-keyring /etc/ceph/ceph.client.admin.keyring && "
-                f"sudo env {env_str} monmaptool --create --add {coord} {mon_ip} --fsid {cluster_fsid} /tmp/monmap --clobber && "
+                f"sudo env {env_str} monmaptool --create --addv {coord} \"[v2:{mon_ip}:3300,v1:{mon_ip}:6789]\" --fsid {cluster_fsid} /tmp/monmap --clobber && "
                 f"sudo env {env_str} ceph-mon --mkfs -i {coord} --monmap /tmp/monmap --keyring /tmp/ceph.mon.keyring && "
-                f"sudo env {env_str} ceph-mon -i {coord} && "
+                f"sudo env {env_str} ceph-mon -i {coord} </dev/null >/dev/null 2>&1 && "
                 f"sudo env {env_str} ceph auth get-or-create mgr.{coord} mon 'allow profile mgr' osd 'allow *' mds 'allow *' "
                 f"-o /var/lib/ceph/mgr/ceph-{coord}/keyring && "
-                f"sudo env {env_str} ceph-mgr -i {coord} && "
+                f"sudo env {env_str} ceph-mgr -i {coord} </dev/null >/dev/null 2>&1 && "
                 "rm -f /tmp/ceph.mon.keyring /tmp/monmap"
             ),
         ),
@@ -174,7 +174,7 @@ def bootstrap_plan(p, mon_ip, devices, fsid=None):
                     f"sudo env {env_str} ceph osd crush add-bucket {shlex.quote(host)} host && "
                     f"sudo env {env_str} ceph osd crush move {shlex.quote(host)} root=default && "
                     f"sudo env {env_str} ceph osd crush add osd.{osd_id} 1.0 host={shlex.quote(host)} && "
-                    f"sudo env {env_str} ceph-osd -i {osd_id}"
+                    f"sudo env {env_str} ceph-osd -i {osd_id} </dev/null >/dev/null 2>&1"
                 ),
             ))
             osd_id += 1
@@ -253,7 +253,8 @@ def main():
         run_parallel(checks)
         # 2. Init MON + MGR on coordinator
         coord = p["coordinator"]
-        subprocess.check_call([*SSH_BASE, coord, bp["steps"][1]["remote_cmd"]], timeout=300)
+        subprocess.check_call([*SSH_BASE, coord, bp["steps"][1]["remote_cmd"]],
+                              stdout=sys.stderr, timeout=300)
         # 3. Fetch conf & admin keyring from coordinator and distribute to all other nodes
         conf_txt = subprocess.check_output([*SSH_BASE, coord, "sudo cat /etc/ceph/ceph.conf"], text=True)
         key_txt = subprocess.check_output([*SSH_BASE, coord, "sudo cat /etc/ceph/ceph.client.admin.keyring"], text=True)
@@ -272,7 +273,8 @@ def main():
             by_host.setdefault(item["host"], []).append(item)
         def init_host(h_items):
             for it in h_items:
-                subprocess.check_call([*SSH_BASE, it["host"], it["remote_cmd"]], timeout=300)
+                subprocess.check_call([*SSH_BASE, it["host"], it["remote_cmd"]],
+                                      stdout=sys.stderr, timeout=300)
             return dict(host=h_items[0]["host"], osds=len(h_items), ok=True)
         with ThreadPoolExecutor(max_workers=min(16, len(by_host))) as pool:
             res = list(pool.map(init_host, by_host.values()))
