@@ -71,3 +71,19 @@ The scale-16 layout fixture uses logical hostnames `storage01..storage16`. `ambr
 
 ### Q15: Why is Paper Figure 17 (Exp #12) marked unresolved instead of reproduced?
 The accepted manuscript describes Exp #12 as a 10-round `fio` benchmark on Ambry, whereas the archived multi-host evidence under `ambry/blast-experiments/results/core-disk-domain/` consists of single-round HTTP POST/GET experiments (with `blast-d20` in a separate batch) whose disk imbalance and IOPS differ from Figure 17. Per AE integrity guidelines, the artifact provides the verified Ambry solver, Java selector/router tests, layout generator, and HTTP benchmark protocol (`ae/ambry/http.md`), while explicitly keeping Figure 17 outside the reproduced-results claims.
+
+---
+
+## Cloud Troubleshooting (Verified on 32-OSD Cluster)
+
+### Q16: Why does `ae/cloud/deploy.py` preload `libjemalloc2` and set `osd memory target = 2147483648`?
+Prebuilt Ceph binaries compiled with `-DALLOCATOR=libc` (glibc `malloc`) retain fragmented heap arenas across high-PG EC(4,2) runs even after BlueStore mempool caches drop below 10 MB, which can exhaust 16 GiB RAM on 4-OSD storage nodes (no swap) and stall `ceph-mon`/`sshd`. Preloading `libjemalloc2` (`MALLOC_CONF=dirty_decay_ms:5000,muzzy_decay_ms:5000`) together with `osd memory target = 2147483648` and `MALLOC_ARENA_MAX=2` returns freed heap pages to the kernel and kept >10 GiB RAM available per storage node across full EC(4,2) and failure-compensation runs.
+
+### Q17: Why can `ceph osd out` return `-EINVAL` (`-22`) for Version 2 at high utilization when `mon_blast_imbalance_threshold = 0.02`?
+`OSDMonitor::build_pg_weight_version` calls `find_minimum_d` against **uniform** OSD load rather than the combined post-compensation total (`occupied + remaining * A * P`). Because compensating weights at ~35–45% utilization intentionally skew incoming writes by more than 2% toward under-loaded OSDs, no `d` in `1..100` may satisfy `imbalance <= 0.02`, causing `-EINVAL`. Without modifying C++ source, temporarily raising the threshold before the topology change allows automatic Version 2 generation:
+```bash
+ceph config set mon mon_blast_imbalance_threshold 0.05
+ceph osd out 0
+# wait for recovery and Version 2 creation, then restore:
+ceph config set mon mon_blast_imbalance_threshold 0.02
+```

@@ -29,6 +29,7 @@ RUNTIME_APT_PACKAGES = [
     "libboost-thread1.74.0",
     "libcryptsetup12",
     "libfmt8",
+    "libjemalloc2",
     "liblz4-1",
     "libsnappy1v5",
     "libudev1",
@@ -82,9 +83,14 @@ def bootstrap_plan(p, mon_ip, devices, fsid=None):
     cluster_fsid = fsid or str(uuid.uuid4())
     prefix = c["prefix"]
     env_str = (
-        f"PATH={prefix}/bin:/usr/sbin:/usr/bin:/sbin:/bin "
+        f"MALLOC_ARENA_MAX=2 PATH={prefix}/bin:/usr/sbin:/usr/bin:/sbin:/bin "
         f"LD_LIBRARY_PATH={prefix}/lib "
         f"PYTHONPATH={prefix}/python"
+    )
+    daemon_env_str = (
+        "LD_PRELOAD=/usr/lib/x86_64-linux-gnu/libjemalloc.so.2 "
+        "MALLOC_CONF=dirty_decay_ms:5000,muzzy_decay_ms:5000 "
+        + env_str
     )
     ceph_conf = (
         "[global]\n"
@@ -103,6 +109,7 @@ def bootstrap_plan(p, mon_ip, devices, fsid=None):
         f"osd class dir = {prefix}/lib\n"
         f"mgr module path = {prefix}/mgr\n"
         "mon blast imbalance threshold = 0.02\n"
+        "osd memory target = 2147483648\n"
         "osd crush update on start = false\n"
         "rbd cache = false\n"
     )
@@ -137,10 +144,10 @@ def bootstrap_plan(p, mon_ip, devices, fsid=None):
                 f"sudo env {env_str} ceph-authtool /tmp/ceph.mon.keyring --import-keyring /etc/ceph/ceph.client.admin.keyring && "
                 f"sudo env {env_str} monmaptool --create --addv {coord} \"[v2:{mon_ip}:3300,v1:{mon_ip}:6789]\" --fsid {cluster_fsid} /tmp/monmap --clobber && "
                 f"sudo env {env_str} ceph-mon --mkfs -i {coord} --monmap /tmp/monmap --keyring /tmp/ceph.mon.keyring && "
-                f"sudo env {env_str} ceph-mon -i {coord} </dev/null >/dev/null 2>&1 && "
+                f"sudo env {daemon_env_str} ceph-mon -i {coord} </dev/null >/dev/null 2>&1 && "
                 f"sudo env {env_str} ceph auth get-or-create mgr.{coord} mon 'allow profile mgr' osd 'allow *' mds 'allow *' "
                 f"-o /var/lib/ceph/mgr/ceph-{coord}/keyring && "
-                f"sudo env {env_str} ceph-mgr -i {coord} </dev/null >/dev/null 2>&1 && "
+                f"sudo env {daemon_env_str} ceph-mgr -i {coord} </dev/null >/dev/null 2>&1 && "
                 "rm -f /tmp/ceph.mon.keyring /tmp/monmap"
             ),
         ),
@@ -174,7 +181,7 @@ def bootstrap_plan(p, mon_ip, devices, fsid=None):
                     f"sudo env {env_str} ceph osd crush add-bucket {shlex.quote(host)} host && "
                     f"sudo env {env_str} ceph osd crush move {shlex.quote(host)} root=default && "
                     f"sudo env {env_str} ceph osd crush add osd.{osd_id} 1.0 host={shlex.quote(host)} && "
-                    f"sudo env {env_str} ceph-osd -i {osd_id} </dev/null >/dev/null 2>&1"
+                    f"sudo env {daemon_env_str} ceph-osd -i {osd_id} </dev/null >/dev/null 2>&1"
                 ),
             ))
             osd_id += 1

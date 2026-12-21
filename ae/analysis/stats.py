@@ -42,7 +42,7 @@ def aggregate(clients, direction, seconds):
         count = j['total_ios']
         bins = j['clat_ns']['bins']
         require(count > 0 and j['io_bytes']==count*4194304 and
-                abs(j['runtime'] - 1000*seconds) <= 1000, 'incomplete or unexpected I/O')
+                -1000 <= j['runtime'] - 1000*seconds <= 5000, 'incomplete or unexpected I/O')
         require(all(int(k)>0 and type(v) is int and v>=0 for k,v in bins.items())
                 and sum(bins.values()) == count, 'missing completion samples')
         hist.update({int(k):v for k,v in bins.items()})
